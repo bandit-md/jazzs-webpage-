@@ -22,7 +22,7 @@ a{color:inherit;text-decoration:none}
 button,input,textarea{font:inherit}
 img{display:block;max-width:100%}
 .wrap{width:min(var(--max),calc(100% - 48px));margin-inline:auto}
-.topbar{position:sticky;top:0;z-index:20;background:rgba(11,17,19,.82);backdrop-filter:blur(18px);border-bottom:1px solid var(--line)}
+.topbar{position:sticky;top:0;z-index:20;background:rgba(11,17,19,.82);-webkit-backdrop-filter:blur(18px);backdrop-filter:blur(18px);border-bottom:1px solid var(--line)}
 .nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:24px}
 .brand{display:flex;align-items:center;gap:12px;font-weight:750;letter-spacing:-.03em}
 .brand-mark{width:34px;height:34px;border-radius:11px;background:var(--mint);color:#17130a;display:grid;place-items:center;font-size:15px;font-weight:900}
@@ -47,7 +47,7 @@ h1 span{color:var(--mint)}
 .meta small{color:var(--muted);font-size:11px;letter-spacing:.1em;text-transform:uppercase}
 .profile-card{position:relative;max-width:340px;margin-left:auto}
 .profile-image{width:100%;height:410px;object-fit:cover;object-position:center 28%;border-radius:180px 180px 26px 26px;filter:saturate(.83);border:1px solid rgba(255,255,255,.15)}
-.profile-tag{position:absolute;bottom:22px;left:-35px;background:rgba(17,26,29,.92);border:1px solid var(--line);border-radius:16px;padding:14px 18px;box-shadow:var(--shadow);backdrop-filter:blur(12px)}
+.profile-tag{position:absolute;bottom:22px;left:-35px;background:rgba(17,26,29,.92);border:1px solid var(--line);border-radius:16px;padding:14px 18px;box-shadow:var(--shadow);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px)}
 .profile-tag b{display:block;font-size:13px}.profile-tag span{color:var(--muted);font-size:11px}
 .orbit{position:absolute;right:-20px;top:48px;width:84px;height:84px;border:1px solid rgba(212,175,55,.35);border-radius:50%;display:grid;place-items:center;color:var(--mint);font-size:11px;letter-spacing:.12em;transform:rotate(12deg)}
 .section{padding:92px 0}
@@ -114,6 +114,28 @@ textarea{min-height:130px;resize:vertical}
  .form-row{grid-template-columns:1fr;gap:0}
  h1{font-size:clamp(47px,14vw,68px)}
 }
+/* Device compatibility */
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%;scroll-padding-top:90px}
+input,select,textarea{width:100%;font-size:16px;background:#0b1214;border:1px solid var(--line);border-radius:11px;color:var(--ink);padding:12px 14px;min-height:48px}
+select:focus{border-color:var(--mint)}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:2px solid var(--lime);outline-offset:2px}
+.brand,.navlinks a,.email-link{min-height:44px;display:inline-flex;align-items:center}
+.nav-cta,.btn{min-height:44px;white-space:nowrap}
+.meta small,.service-number,.price small,.scope,.note,.skill,.form-help,.footer,.visual-caption,.eyebrow,.kicker,.step-no,.profile-tag span,.orbit,label{font-size:12px}
+@media(max-width:1230px){.orbit{right:0}}
+@media(max-width:1100px){.service-grid{grid-template-columns:repeat(2,1fr)}}
+@media(min-width:651px) and (max-width:1100px){.service{min-height:250px}}
+@media(max-width:650px){.service-grid{grid-template-columns:1fr}}
+@media(max-width:650px){
+ html{scroll-padding-top:124px}
+ .nav{height:auto;min-height:66px;flex-wrap:wrap;row-gap:0;column-gap:12px;padding-top:8px}
+ .brand{font-size:14px;gap:9px;white-space:nowrap}
+ .navlinks{display:flex;order:3;width:100%;justify-content:space-between;font-size:13px}
+ .visual-stack{min-height:390px}.visual-caption{left:0;bottom:0;max-width:30%;line-height:1.6}
+ .profile-card{width:80%;margin:0 auto}.profile-tag{left:-16px}
+}
+@media(max-width:360px){.profile-tag span{display:none}.nav{column-gap:8px}.brand{font-size:11px;letter-spacing:0;gap:6px}.nav-cta{padding:10px 11px;font-size:12px}.brand-mark{width:28px;height:28px}.hero-actions .btn{width:100%}h1{font-size:42px}}
+@media(max-height:500px) and (orientation:landscape){.topbar{position:static}html{scroll-padding-top:0}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important}}
 </style>
 </head>
@@ -143,7 +165,7 @@ textarea{min-height:130px;resize:vertical}
    </div>
   </div>
   <div class="profile-card">
-   <img class="profile-image" src="images/portrait.jpg" alt="Portrait of Jazz Forbes-Browne">
+   <img class="profile-image" src="images/portrait.jpg" width="1026" height="1026" alt="Portrait of Jazz Forbes-Browne">
    <div class="orbit">BUILD<br>BETTER</div>
    <div class="profile-tag"><b>Jazz Forbes-Browne</b><span>Web3 · Blockchain · AI · Automation</span></div>
   </div>
@@ -189,8 +211,8 @@ textarea{min-height:130px;resize:vertical}
 <section class="section" id="about">
  <div class="wrap about-grid">
   <div class="visual-stack">
-   <img class="mountain" src="images/mountains.jpg" alt="Quiet green mountain ranges beneath a soft sky">
-   <img class="car" src="images/car.jpg" alt="Black sports car in a field at dusk">
+   <img class="mountain" src="images/mountains.jpg" width="1198" height="675" loading="lazy" alt="Quiet green mountain ranges beneath a soft sky">
+   <img class="car" src="images/car.jpg" width="1199" height="675" loading="lazy" alt="Black sports car in a field at dusk">
    <div class="visual-caption">Focused thinking. Practical building.</div>
   </div>
   <div class="about-copy">
@@ -234,7 +256,7 @@ textarea{min-height:130px;resize:vertical}
     <div class="field"><label for="reply">Your email</label><input id="reply" name="reply" type="email" autocomplete="email" placeholder="you@example.com" required></div>
    </div>
    <div class="field"><label for="service">What do you need help with?</label>
-    <select id="service" name="service" style="width:100%;background:#0b1214;border:1px solid var(--line);border-radius:11px;color:var(--ink);padding:13px 14px;font:inherit;font-size:13px">
+    <select id="service" name="service">
      <option value="Web3 & tech research">Web3 & tech research</option><option value="Simple AI workflow">Simple AI workflow</option><option value="API connection">API connection</option><option value="One-page website">One-page website</option><option value="Something else">Something else</option>
     </select>
    </div>
