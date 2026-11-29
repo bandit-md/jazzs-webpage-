@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 190" role="img" aria-labelledby="title">
+<title id="title">Jazz Forbes-Browne — Web3, Blockchain, AI and Automation</title>
+<rect width="920" height="190" rx="18" fill="#0B0B0F"/>
+<g transform="translate(12 0) scale(.72)">
+<path d="M207 61A105 105 0 1 0 220 158" fill="none" stroke="#D4AF37" stroke-width="8" stroke-linecap="round"/>
+<path d="M45 191L91 166V67h19v111L45 207z" fill="#D4AF37"/>
+<path d="M113 91h67l23 23-23 23h-52v18h52l-23 23h-67V73h67l23 18h-67z" fill="#D4AF37"/>
+</g>
+<path d="M205 32V158" stroke="#D4AF37" stroke-width="2"/>
+<text x="244" y="82" fill="#F5F5F5" font-family="Montserrat,Arial,sans-serif" font-size="37" letter-spacing="2">JAZZ FORBES-BROWNE</text>
+<text x="246" y="119" fill="#D4AF37" font-family="Montserrat,Arial,sans-serif" font-size="15" letter-spacing="4">WEB3  •  BLOCKCHAIN  •  AI  •  AUTOMATION</text>
+<text x="246" y="151" fill="#AEB6BC" font-family="Montserrat,Arial,sans-serif" font-size="12" letter-spacing="3">BUILD  •  OPTIMISE  •  INNOVATE</text>
+</svg>
