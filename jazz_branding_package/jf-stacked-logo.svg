@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 500" role="img" aria-labelledby="title">
+<title id="title">Jazz Forbes-Browne stacked logo</title>
+<rect width="520" height="500" rx="24" fill="#0B0B0F"/>
+<g transform="translate(125 20) scale(1.08)">
+<path d="M207 61A105 105 0 1 0 220 158" fill="none" stroke="#D4AF37" stroke-width="8" stroke-linecap="round"/>
+<path d="M45 191L91 166V67h19v111L45 207z" fill="#D4AF37"/>
+<path d="M113 91h67l23 23-23 23h-52v18h52l-23 23h-67V73h67l23 18h-67z" fill="#D4AF37"/>
+</g>
+<text x="260" y="326" text-anchor="middle" fill="#F5F5F5" font-family="Montserrat,Arial,sans-serif" font-size="27" letter-spacing="1.4">JAZZ FORBES-BROWNE</text>
+<text x="260" y="365" text-anchor="middle" fill="#D4AF37" font-family="Montserrat,Arial,sans-serif" font-size="13" letter-spacing="3">WEB3  •  BLOCKCHAIN  •  AI</text>
+<text x="260" y="420" text-anchor="middle" fill="#AEB6BC" font-family="Montserrat,Arial,sans-serif" font-size="12" letter-spacing="2">BUILD • OPTIMISE • INNOVATE</text>
+</svg>

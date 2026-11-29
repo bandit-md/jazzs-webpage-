@@ -1,0 +1,270 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0B0B0F">
+<link rel="icon" type="image/svg+xml" href="jazz_branding_package/favicon.svg">
+<link rel="shortcut icon" href="jazz_branding_package/favicon.svg">
+
+<meta name="description" content="Jazz Forbes-Browne — independent Web3, blockchain, AI and digital operations support.">
+<title>Jazz Forbes-Browne — Build • Optimise • Innovate</title>
+<style>
+:root{
+  --bg:#0B0B0F;--panel:#141519;--panel2:#1c2026;--ink:#F5F5F5;--muted:#AEB6BC;
+  --line:rgba(245,245,245,.14);--mint:#D4AF37;--lime:#E8C65A;--warm:#B88622;
+  --max:1160px;--radius:22px;--shadow:0 24px 80px rgba(0,0,0,.28)
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Montserrat,Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;line-height:1.6}
+a{color:inherit;text-decoration:none}
+button,input,textarea{font:inherit}
+img{display:block;max-width:100%}
+.wrap{width:min(var(--max),calc(100% - 48px));margin-inline:auto}
+.topbar{position:sticky;top:0;z-index:20;background:rgba(11,17,19,.82);backdrop-filter:blur(18px);border-bottom:1px solid var(--line)}
+.nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:24px}
+.brand{display:flex;align-items:center;gap:12px;font-weight:750;letter-spacing:-.03em}
+.brand-mark{width:34px;height:34px;border-radius:11px;background:var(--mint);color:#17130a;display:grid;place-items:center;font-size:15px;font-weight:900}
+.navlinks{display:flex;align-items:center;gap:30px;color:var(--muted);font-size:13px}
+.navlinks a:hover{color:var(--ink)}
+.nav-cta,.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;border-radius:999px;padding:12px 19px;font-size:13px;font-weight:750;transition:.2s ease}
+.nav-cta,.btn-primary{background:var(--mint);color:#17130a}
+.nav-cta:hover,.btn-primary:hover{background:#E8C65A;transform:translateY(-2px)}
+.btn-quiet{border:1px solid var(--line);color:var(--ink)}
+.btn-quiet:hover{border-color:var(--mint);color:var(--mint)}
+.hero{padding:78px 0 64px;position:relative;overflow:hidden}
+.hero:before{content:"";position:absolute;width:620px;height:620px;right:-230px;top:-270px;background:radial-gradient(circle,rgba(185,231,212,.13),transparent 68%);pointer-events:none}
+.eyebrow{display:flex;align-items:center;gap:10px;color:var(--mint);font-size:11px;font-weight:800;letter-spacing:.19em;text-transform:uppercase}
+.eyebrow:before{content:"";width:24px;height:1px;background:var(--mint)}
+.hero-grid{display:grid;grid-template-columns:1.12fr .88fr;gap:64px;align-items:center}
+h1{font-size:clamp(46px,7vw,82px);line-height:.99;letter-spacing:-.075em;margin:24px 0 24px;max-width:760px}
+h1 span{color:var(--mint)}
+.hero-copy{max-width:590px;color:var(--muted);font-size:17px}
+.hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:32px}
+.hero-meta{display:flex;gap:28px;flex-wrap:wrap;margin-top:42px;padding-top:22px;border-top:1px solid var(--line)}
+.meta strong{display:block;font-size:20px;letter-spacing:-.04em}
+.meta small{color:var(--muted);font-size:11px;letter-spacing:.1em;text-transform:uppercase}
+.profile-card{position:relative;max-width:340px;margin-left:auto}
+.profile-image{width:100%;height:410px;object-fit:cover;object-position:center 28%;border-radius:180px 180px 26px 26px;filter:saturate(.83);border:1px solid rgba(255,255,255,.15)}
+.profile-tag{position:absolute;bottom:22px;left:-35px;background:rgba(17,26,29,.92);border:1px solid var(--line);border-radius:16px;padding:14px 18px;box-shadow:var(--shadow);backdrop-filter:blur(12px)}
+.profile-tag b{display:block;font-size:13px}.profile-tag span{color:var(--muted);font-size:11px}
+.orbit{position:absolute;right:-20px;top:48px;width:84px;height:84px;border:1px solid rgba(212,175,55,.35);border-radius:50%;display:grid;place-items:center;color:var(--mint);font-size:11px;letter-spacing:.12em;transform:rotate(12deg)}
+.section{padding:92px 0}
+.section-head{display:flex;align-items:end;justify-content:space-between;gap:28px;margin-bottom:34px}
+.kicker{color:var(--mint);font-size:11px;font-weight:800;letter-spacing:.18em;text-transform:uppercase}
+h2{font-size:clamp(34px,4.5vw,52px);line-height:1.05;letter-spacing:-.06em;margin:12px 0 0}
+.section-intro{max-width:390px;color:var(--muted);font-size:14px;margin:0}
+.services{background:#101116;border-block:1px solid var(--line)}
+.service-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.service{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:24px 20px;min-height:285px;display:flex;flex-direction:column;transition:.22s ease}
+.service:hover{transform:translateY(-5px);border-color:rgba(212,175,55,.48);background:#142024}
+.service-number{color:var(--mint);font-size:11px;letter-spacing:.14em;font-weight:800}
+.service h3{font-size:19px;line-height:1.2;letter-spacing:-.04em;margin:28px 0 10px}
+.service p{color:var(--muted);font-size:13px;margin:0 0 24px}
+.price-row{margin-top:auto;border-top:1px solid var(--line);padding-top:16px;display:flex;align-items:end;justify-content:space-between;gap:10px}
+.price{font-size:27px;font-weight:800;letter-spacing:-.06em}
+.price small{font-size:10px;color:var(--muted);font-weight:500;letter-spacing:0}
+.scope{font-size:10px;color:var(--muted);text-align:right}
+.note{margin-top:18px;color:var(--muted);font-size:11px}
+.about-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:60px;align-items:center}
+.visual-stack{position:relative;min-height:440px}
+.visual-stack img{position:absolute;object-fit:cover;border-radius:var(--radius);border:1px solid var(--line);box-shadow:var(--shadow)}
+.visual-stack .mountain{width:82%;height:300px;left:0;top:0}
+.visual-stack .car{width:65%;height:220px;right:0;bottom:0}
+.visual-caption{position:absolute;left:18px;bottom:20px;color:#fff;text-shadow:0 2px 12px #000;font-size:10px;letter-spacing:.14em;text-transform:uppercase;z-index:2}
+.about-copy p{color:var(--muted);font-size:15px}
+.skills{display:flex;flex-wrap:wrap;gap:8px;margin-top:24px}
+.skill{border:1px solid var(--line);border-radius:999px;padding:8px 12px;color:#E1E3E5;font-size:11px}
+.process{background:#101116;border-block:1px solid var(--line)}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.step{border-top:1px solid var(--line);padding-top:20px}
+.step-no{font-size:11px;color:var(--mint);letter-spacing:.14em;font-weight:800}
+.step h3{font-size:18px;letter-spacing:-.03em;margin:16px 0 8px}
+.step p{font-size:13px;color:var(--muted);margin:0;max-width:300px}
+.contact-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:64px}
+.contact-copy p{color:var(--muted);font-size:14px;max-width:390px}
+.email-link{display:inline-block;color:var(--mint);font-size:16px;font-weight:700;margin-top:16px;overflow-wrap:anywhere}
+.contact-form{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:28px}
+.form-row{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+label{display:block;color:#E1E3E5;font-size:11px;font-weight:700;margin-bottom:7px}
+input,textarea{width:100%;background:#0b1214;border:1px solid var(--line);border-radius:11px;color:var(--ink);padding:13px 14px;outline:none;font-size:13px}
+input:focus,textarea:focus{border-color:var(--mint)}
+.field{margin-bottom:15px}
+textarea{min-height:130px;resize:vertical}
+.form-help{font-size:10px;color:var(--muted);margin:12px 0 0}
+.contact-form .btn{border:0;cursor:pointer;width:100%;margin-top:4px}
+.footer{border-top:1px solid var(--line);padding:24px 0;color:var(--muted);font-size:11px}
+.footer-inner{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+.footer strong{color:var(--ink)}
+@media(max-width:900px){
+ .hero-grid{gap:32px}.service-grid{grid-template-columns:repeat(2,1fr)}
+ .about-grid,.contact-grid{gap:36px}.profile-image{height:370px}
+}
+@media(max-width:650px){
+ .wrap{width:min(var(--max),calc(100% - 32px))}
+ .nav{height:66px}.navlinks{display:none}.nav-cta{padding:10px 14px}
+ .hero{padding:54px 0 56px}.hero-grid{grid-template-columns:1fr;gap:42px}
+ .profile-card{width:72%;margin:0 auto 0 30px}.profile-image{height:350px}
+ .section{padding:68px 0}.section-head{display:block}.section-intro{margin-top:18px}
+ .service-grid{grid-template-columns:1fr}.service{min-height:245px}
+ .about-grid,.contact-grid{grid-template-columns:1fr}
+ .visual-stack{min-height:360px}.visual-stack .mountain{height:245px}.visual-stack .car{height:170px}
+ .steps{grid-template-columns:1fr;gap:28px}
+ .form-row{grid-template-columns:1fr;gap:0}
+ h1{font-size:clamp(47px,14vw,68px)}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important}}
+</style>
+</head>
+<body>
+<header class="topbar">
+  <nav class="nav wrap" aria-label="Main navigation">
+    <a class="brand" href="#home"><img class="brand-mark" src="jazz_branding_package/jf-monogram.svg" alt="" style="object-fit:contain;padding:3px;background:#0B0B0F;border:1px solid #D4AF37"><span>JAZZ FORBES-BROWNE</span></a>
+    <div class="navlinks"><a href="#services">Services</a><a href="#about">About</a><a href="#process">How it works</a></div>
+    <a class="nav-cta" href="#contact">Let’s talk <span aria-hidden="true">↗</span></a>
+  </nav>
+</header>
+
+<main id="home">
+<section class="hero">
+ <div class="wrap hero-grid">
+  <div>
+   <div class="eyebrow">BUILD • OPTIMISE • INNOVATE</div>
+   <h1>Build with purpose.<br><span>Move with clarity.</span></h1>
+   <p class="hero-copy">I help individuals and small businesses get useful digital work done — from simple automations and API connections to Web3 research and clean web experiences.</p>
+   <div class="hero-actions">
+    <a class="btn btn-primary" href="#services">Explore services <span>↘</span></a>
+    <a class="btn btn-quiet" href="#contact">Send an enquiry</a>
+   </div>
+   <div class="hero-meta">
+    <div class="meta"><strong>5 years</strong><small>Web3 & digital asset experience</small></div>
+    <div class="meta"><strong>UK based</strong><small>Independent & remote</small></div>
+   </div>
+  </div>
+  <div class="profile-card">
+   <img class="profile-image" src="images/portrait.jpg" alt="Portrait of Jazz Forbes-Browne">
+   <div class="orbit">BUILD<br>BETTER</div>
+   <div class="profile-tag"><b>Jazz Forbes-Browne</b><span>Web3 · Blockchain · AI · Automation</span></div>
+  </div>
+ </div>
+</section>
+
+<section class="section services" id="services">
+ <div class="wrap">
+  <div class="section-head">
+   <div><div class="kicker">Straightforward support</div><h2>Small jobs. Useful results.</h2></div>
+   <p class="section-intro">Clear starter prices for focused pieces of work. Every job begins with a quick scope check so the price and deliverable are agreed before I start.</p>
+  </div>
+  <div class="service-grid">
+   <article class="service">
+    <div class="service-number">01 / RESEARCH</div>
+    <h3>Web3 & tech research</h3>
+    <p>Plain-English research into a blockchain project, tool, platform or digital workflow, with a concise findings summary.</p>
+    <div class="price-row"><div class="price">£35 <small>/ from</small></div><div class="scope">One focused topic<br>short written summary</div></div>
+   </article>
+   <article class="service">
+    <div class="service-number">02 / AUTOMATION</div>
+    <h3>Simple AI workflow</h3>
+    <p>Set up or improve one repeatable task using available AI tools and a practical step-by-step workflow.</p>
+    <div class="price-row"><div class="price">£55 <small>/ from</small></div><div class="scope">One workflow<br>basic setup</div></div>
+   </article>
+   <article class="service">
+    <div class="service-number">03 / INTEGRATION</div>
+    <h3>API connection</h3>
+    <p>Connect one service to another using an existing API, with a basic test and handover notes.</p>
+    <div class="price-row"><div class="price">£75 <small>/ from</small></div><div class="scope">One API<br>simple integration</div></div>
+   </article>
+   <article class="service">
+    <div class="service-number">04 / WEB PRESENCE</div>
+    <h3>One-page website</h3>
+    <p>A clean, responsive landing page for a service, project or personal brand, with contact details and a clear call to action.</p>
+    <div class="price-row"><div class="price">£120 <small>/ from</small></div><div class="scope">Single page<br>mobile-friendly</div></div>
+   </article>
+  </div>
+  <p class="note">Starter estimates in GBP, not binding quotes. Final cost depends on the brief, access, tools and complexity. Hosting, paid subscriptions and third-party fees are not included.</p>
+ </div>
+</section>
+
+<section class="section" id="about">
+ <div class="wrap about-grid">
+  <div class="visual-stack">
+   <img class="mountain" src="images/mountains.jpg" alt="Quiet green mountain ranges beneath a soft sky">
+   <img class="car" src="images/car.jpg" alt="Black sports car in a field at dusk">
+   <div class="visual-caption">Focused thinking. Practical building.</div>
+  </div>
+  <div class="about-copy">
+   <div class="kicker">A little about me</div>
+   <h2>Curious by nature.<br>Practical by design.</h2>
+   <p>I’m Jazz, a self-directed developer based in the UK, with five years of hands-on experience across Web3, blockchain and digital asset markets. I enjoy understanding how systems work, researching unfamiliar technology and turning ideas into functional solutions.</p>
+   <p>My approach is independent and straightforward: understand the problem, agree a sensible scope, build or research what’s needed, then hand over clearly.</p>
+   <div class="skills" aria-label="Technical skills">
+    <span class="skill">Solidity</span><span class="skill">Rust</span><span class="skill">TypeScript</span><span class="skill">JavaScript</span><span class="skill">Python</span><span class="skill">Web3 & dApps</span><span class="skill">Smart contracts</span><span class="skill">API integrations</span><span class="skill">AI tools</span><span class="skill">Workflow automation</span>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="section process" id="process">
+ <div class="wrap">
+  <div class="section-head">
+   <div><div class="kicker">No complicated process</div><h2>From message to done.</h2></div>
+   <p class="section-intro">A simple way to get a small technical task moving, without a long agency process.</p>
+  </div>
+  <div class="steps">
+   <div class="step"><div class="step-no">STEP 01</div><h3>Tell me what you need</h3><p>Send a short description of the task, what you’re trying to achieve and any relevant links or requirements.</p></div>
+   <div class="step"><div class="step-no">STEP 02</div><h3>Agree the scope & price</h3><p>I’ll confirm whether it’s a good fit, what’s included, the expected turnaround and the final price before work begins.</p></div>
+   <div class="step"><div class="step-no">STEP 03</div><h3>Get your handover</h3><p>You receive the agreed work, a simple explanation and any practical notes needed to use it.</p></div>
+  </div>
+ </div>
+</section>
+
+<section class="section" id="contact">
+ <div class="wrap contact-grid">
+  <div class="contact-copy">
+   <div class="kicker">Start a conversation</div>
+   <h2>Have a task<br>in mind?</h2>
+   <p>Send over the details, even if they’re still rough. I’ll take a look and let you know what a sensible next step could be.</p>
+   <div class="kicker" style="margin-top:34px">Email</div>
+   <a class="email-link" href="mailto:JazzFBrowne556@icloud.com">JazzFBrowne556@icloud.com ↗</a>
+  </div>
+  <form class="contact-form" id="enquiry-form">
+   <div class="form-row">
+    <div class="field"><label for="name">Your name</label><input id="name" name="name" autocomplete="name" placeholder="Name" required></div>
+    <div class="field"><label for="reply">Your email</label><input id="reply" name="reply" type="email" autocomplete="email" placeholder="you@example.com" required></div>
+   </div>
+   <div class="field"><label for="service">What do you need help with?</label>
+    <select id="service" name="service" style="width:100%;background:#0b1214;border:1px solid var(--line);border-radius:11px;color:var(--ink);padding:13px 14px;font:inherit;font-size:13px">
+     <option value="Web3 & tech research">Web3 & tech research</option><option value="Simple AI workflow">Simple AI workflow</option><option value="API connection">API connection</option><option value="One-page website">One-page website</option><option value="Something else">Something else</option>
+    </select>
+   </div>
+   <div class="field"><label for="message">A few details</label><textarea id="message" name="message" placeholder="What would you like to get done?" required></textarea></div>
+   <button class="btn btn-primary" type="submit">Prepare email <span>↗</span></button>
+   <p class="form-help">This form opens your email app with the enquiry filled in. It does not send or store your details on this website.</p>
+  </form>
+ </div>
+</section>
+</main>
+
+<footer class="footer">
+ <div class="wrap footer-inner"><span>© <span id="year"></span> <strong>Jazz Forbes-Browne</strong>. Independent digital support.</span><span>Web3 · Blockchain · AI · Digital operations</span></div>
+</footer>
+<script>
+document.getElementById('year').textContent = new Date().getFullYear();
+document.getElementById('enquiry-form').addEventListener('submit', function(event){
+  event.preventDefault();
+  const data = new FormData(this);
+  const subject = `Website enquiry — ${data.get('service')}`;
+  const body = [
+    `Name: ${data.get('name')}`,
+    `Email: ${data.get('reply')}`,
+    `Service: ${data.get('service')}`,
+    '',
+    'Project details:',
+    data.get('message')
+  ].join('\n');
+  window.location.href = `mailto:JazzFBrowne556@icloud.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+});
+</script>
+</body>
+</html>
